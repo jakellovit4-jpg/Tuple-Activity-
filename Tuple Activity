@@ -1,0 +1,36 @@
+#ACTIVITY 1
+
+colors = ("red", "green", "blue")
+
+print(colors[0])   # first item
+print(colors[-1])  # last item
+
+#ACTIVITY 2
+
+numbers = (10, 20, 30, 40, 50)
+
+print(numbers[1:4])  # (20, 30, 40)
+
+#ACTIVITY 3
+
+nums = (1, 2, 2, 3, 2)
+
+print(nums.count(2))  # count of 2
+print(nums.index(3))  # index of 3
+
+#ACTIVITY 4
+
+point = (5, 10)
+
+x, y = point
+
+print("x =", x)
+print("y =", y)
+
+#ACTIVITY 5
+
+t1 = (1, 2)
+t2 = (3, 4)
+
+result = (t1 + t2) * 2
+print(result)
